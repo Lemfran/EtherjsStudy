@@ -59,14 +59,14 @@ const structMintParams = {
     token0: addressMytoken, // address类型
     token1: addressWETH, // address类型
     fee: 3000, // uint24类型
-    tickLower: -190000, // int24类型
-    tickUpper: -200000, // int24类型
+    tickLower: -200000, // int24类型
+    tickUpper: -190000, // int24类型
     amount0Desired: 100000000000000n, // uint256类型
     amount1Desired: 100000000000000n, // uint256类型
     amount0Min: 0n, // uint256类型
     amount1Min: 0n, // uint256类型
     recipient: wallet1.address, // address类型
-    deadline: BigInt('0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'),// uint256类型
+    deadline: BigInt(deadline),// uint256类型
 }
 
 async function main() {
@@ -142,7 +142,7 @@ async function main() {
     } catch (error) {
         console.error("执行过程中出错:", error);
     }
-    
+
 }
 
 main()
