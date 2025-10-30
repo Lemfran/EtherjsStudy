@@ -1,0 +1,68 @@
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 构建产物
+dist
+dist-ssr
+*.local
+
+# 编辑器目录和文件
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 环境变量
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 测试覆盖率
+coverage
+*.lcov
+.nyc_output
+
+# 日志
+logs
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+.cache
+
+# OS生成的文件
+Thumbs.db
+.DS_Store
+
+# 调试
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 生产构建
+build/
+
+# 可选npm缓存目录
+.npm
+
+# 可选ESLint缓存
+.eslintcache
+
+# 可选REPL历史
+.node_repl_history
+
+# Yarn Integrity file
+.yarn-integrity
